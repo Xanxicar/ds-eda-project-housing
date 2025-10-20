@@ -1,7 +1,4 @@
-[![Shipping files](https://github.com/neuefische/ds-eda-project-template/actions/workflows/workflow-03.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-eda-project-template/actions/workflows/workflow-03.yml)
-# ds-project-template
-
-Template for creating ds simple projects
+# Exploratory Data Analysis of King County property sales data
 
 ## Requirements
 
@@ -96,3 +93,17 @@ Before you can start with plotly in Jupyter Lab you have to install node.js (if 
     pip install -r requirements.txt
     ```
  
+## Connecting to the remote data base
+Open the .env configuration file and fill in the user name and password:<br>
+
+#### PostgreSQL connection settings for psycopg2:
+DATABASE = "postgres"<br>
+USER_DB = "<span style="color:red; font-weight:bold; font-size:14px;">USERNAME</span>"<br>
+PASSWORD = "<span style="color:red; font-weight:bold; font-size:14px;">PASSWORD</span>"<br>
+HOST = "ds-sql-playground.c8g8r1deus2v.eu-central-1.rds.amazonaws.com"<br>
+PORT = "5432"<br>
+
+#### PostgreSQL connection settings for sqlalchemy:
+DB_STRING = "postgresql://<span style="color:red; font-weight:bold; font-size:14px;">USERNAME</span><span style="font-weight:bold; font-size:18px;">:</span><span style="color:red; font-weight:bold; font-size:14px;">PASSWORD</span>@ds-sql-playground.c8g8r1deus2v.eu-central-1.rds.amazonaws.com:5432/postgres"
+
+Access to the DB is restricted. You need to be part of the development team to get access. Contact the product owner or data base administrator if necessary.
